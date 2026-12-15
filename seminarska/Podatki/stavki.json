@@ -1,0 +1,3474 @@
+[
+  {
+    "video_id": "v01",
+    "sentence_id": 1,
+    "besedilo": "Živjo, živjo, živjo, pa tajno, še včeri si me upolil.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 2,
+    "besedilo": "Ej, čau.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 3,
+    "besedilo": "Čau.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 4,
+    "besedilo": "Kako pa je?",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 5,
+    "besedilo": "Ja, hlačen sem, ne.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 6,
+    "besedilo": "In?",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 7,
+    "besedilo": "Ja, ne od prehladilnika.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 8,
+    "besedilo": "Kako pa to?",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 9,
+    "besedilo": "Ja, včeri sem ga na štimo tako, da mi malo pomaga pri hujišanju in zdaj pa...",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 10,
+    "besedilo": "Čakaj, dovolj je.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 11,
+    "besedilo": "Živjo.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 12,
+    "besedilo": "Čakaj, Maret, tebe vboga.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 13,
+    "besedilo": "Ja, prepozna moj glas.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 14,
+    "besedilo": "Ja, super, mislim, mojega bi tudi lahko prepoznal, jaz sem ga kupil.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 15,
+    "besedilo": "Ja, okej, ampak ti si mu včeri rekel, da hoče svojiti.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 16,
+    "besedilo": "Ja, mreko že rekel, ne, ampak...",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 17,
+    "besedilo": "Ja, torej te vboga, ne?",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 18,
+    "besedilo": "Seveda me vboga.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 19,
+    "besedilo": "Daj, pod stresom si no.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 20,
+    "besedilo": "Ja, to pa sem, ker mi tudi ura javi, da sem pod stresom.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 21,
+    "besedilo": "Ja.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 22,
+    "besedilo": "Včeri sem lač, ne malo sem, pod stresom.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 23,
+    "besedilo": "Pa tudi malo preveč kričiš.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 24,
+    "besedilo": "Ja, tudi tom, evo, še to mi je javno začet.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 25,
+    "besedilo": "Veš, kaj pa meni se zdi, da...",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 26,
+    "besedilo": "Čakaj, čakaj, čakaj.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 27,
+    "besedilo": "Tladilnik mi javlja, da ti čisto premalo hodiš.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 28,
+    "besedilo": "Super.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 29,
+    "besedilo": "In da moraš nas prehodi.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 30,
+    "besedilo": "Tako da...",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 31,
+    "besedilo": "Ta trenutek, da greva.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 32,
+    "besedilo": "Preva.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 33,
+    "besedilo": "Čakaj, če je ona...",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 34,
+    "besedilo": "Živja.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 35,
+    "besedilo": "Živja.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 36,
+    "besedilo": "To dela.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 37,
+    "besedilo": "Alen.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 38,
+    "besedilo": "Ja, ja, ja.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 39,
+    "besedilo": "Že greva.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 40,
+    "besedilo": "Očitno se naredi začel v hujšec.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 41,
+    "besedilo": "Torek.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 42,
+    "besedilo": "Jože, čestitam za ta uvodni ples.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 43,
+    "besedilo": "Se je bilo težko naučiti te plesne korake.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 44,
+    "besedilo": "Jože, čestitam za ta uvodni ples.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 45,
+    "besedilo": "Se je bilo težko naučiti te plesne korake.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 46,
+    "besedilo": "Jaz sem se šolo malce preskočil in šel kar na direktno programiranje korakov.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 47,
+    "besedilo": "Sice pa vsak moj premik je bolj kot ples.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 48,
+    "besedilo": "Previdno merjena hoja v ritmu algoritvo.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 49,
+    "besedilo": "A te lahko prosim, da se sprehodiš do Luke?",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 50,
+    "besedilo": "Z veseljem bi se sprehodil, ampak kamere so trenutno izkljubljene, zato ne zaznavam prostora in nočem, komu povoziti stopala.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 51,
+    "besedilo": "Luka me z veseljem postali, kamor želi.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 52,
+    "besedilo": "Kdor me je nastavil, naj tudi odgovarja.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 53,
+    "besedilo": "Ajne.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 54,
+    "besedilo": "Luka, v vašem podjetju ste razvili Jožeta.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 55,
+    "besedilo": "Verjetno se je preskusil tudi v še kakšnih drugih človeških dejavnostih, polik plesa, seveda.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 56,
+    "besedilo": "V čem vse še?",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 57,
+    "besedilo": "Ja, mislim, večino ima v pogovoru z ljudmi.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 58,
+    "besedilo": "Hkrati pa tudi v nekih osnovnih delih.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 59,
+    "besedilo": "Torej, miz teleoperacijo, to je, ko daš via ročala na sebe in kontroliraš roboto in lahko upravljaš.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 60,
+    "besedilo": "Torej lahko se premikaš naprej, lahko zagrabiš predmet in s tem tako Jože ponavlja.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 61,
+    "besedilo": "Hkrati pa se s tem dobivajo podatki, na kateri se ta robot lahko navči, da bo enkrat lahko to upravilo upravil sam.",
+    "stevilo_besed": 22,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 62,
+    "besedilo": "Vi se ukvarjate z računalniškim vidom.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 63,
+    "besedilo": "Kaj bi lahko rekli?",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 64,
+    "besedilo": "Koliko še recimo manjka Jože, da bi se samostojno gibal v prostoru?",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 65,
+    "besedilo": "Ja, tako kot na hitrke pogledam, kakšne senzore ima, se pravi ima kamere, ki so sposobne zaznavati globino.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 66,
+    "besedilo": "Da bi rekel, da po nekem prostoru, ki je naprej znan, če je dovolj učnih podatkov na voljo, bi lahko Jožeta naučili, da bi zaznaval v okolje, razpoznaval znane objekte, zaznaval globino in imel neke sisteme vodanja, ki jim omogočajo izugibanje v vir.",
+    "stevilo_besed": 43,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 67,
+    "besedilo": "V tem smislu bi se lahko gibal po takem prostoru.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 68,
+    "besedilo": "Ampak prenos takih sistemov v splošna okolja pa zahteva algoritme, ki so sposobni se izkustve naučiti, prilagajati na okolje.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 69,
+    "besedilo": "Poleg tega pa potrebujejo nekakšen svetovni model.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 70,
+    "besedilo": "To pomeni, da se mora Jože zavedati, kaj se zgodi, ko izvede neko akcijo.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 71,
+    "besedilo": "Recimo, če je naloga pobrati kozarec iz mize in Jože premakne roko, pred njim je pa miza, bi mu ta svetovni model mogel pokazati, da se bo miza prevrnila, to bi preplaniral in potem uspešno prijel kozarec.",
+    "stevilo_besed": 37,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 72,
+    "besedilo": "Taki sistemi se razvijajo, so pa stvar špedno znanstvenega razvoja, znanstvene domene.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 73,
+    "besedilo": "Kaj pa recimo Jože novinarstvo bi lahko vodil vodajo, pripravljal prispevke, posnev kakšno izjavo?",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 74,
+    "besedilo": "Vprašanje znam postavljati, ampak novinarstvo ni samo to.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 75,
+    "besedilo": "Treba je izbrati pravo vprašanje in prepoznati, kdo te vleče za nos.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 76,
+    "besedilo": "Lahko pa preuzama nočno branje.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 77,
+    "besedilo": "Meni ni treba spati, pa še glas imam že ugrajen.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 78,
+    "besedilo": "Kaj vse sestavlja Jože?",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 79,
+    "besedilo": "Ta računalniški vid, vizualno zaznavanje, okolice vidimo, da maha.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 80,
+    "besedilo": "Kaj je še to, kar ga sestavlja?",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 81,
+    "besedilo": "Ja, mislim, vidimo, da je en kup železa in elektromotorjev.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 82,
+    "besedilo": "Vnotraj sta dva računalnika.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 83,
+    "besedilo": "En računalnik skrbi zato, da lovira vnoteže, ta najbolj kompleksen del in da dela te, rečemo, osnovne gibe pa plesanje.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 84,
+    "besedilo": "Pol ima pa drugi računalnik.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 85,
+    "besedilo": "Ta drugi računalnik pa vsem razvijalcem pomogoča, da na njega naložijo neke aplikacije.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 86,
+    "besedilo": "In te aplikacije so lahko uporaba senzorov, tako smo se že pogovarjali od lidera globinske kamer, navadne kamere in vse programske opreme, ki bi tekla na robotu, da bi izvajal neke akcije.",
+    "stevilo_besed": 32,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 87,
+    "besedilo": "Kdaj slišimo iz kakšnega znanstveno fantastičnega filma ali pa smo videli vstajo roboto, je to nekaj, kar se morda lahko tudi nam zgodi ali ne?",
+    "stevilo_besed": 25,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 88,
+    "besedilo": "Kaj meni ta, dr.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 89,
+    "besedilo": "Kristan?",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 90,
+    "besedilo": "Vse se lahko zgodi.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 91,
+    "besedilo": "Jaz bi rekel, da trenutni modeli niso nujno prava metodološka smer, ki bi omogočil generalno umetno inteligenco, ki bi bila potrebna za nekaj takega.",
+    "stevilo_besed": 24,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 92,
+    "besedilo": "Ne vemo.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 93,
+    "besedilo": "Bi pa rekel, da kar pa je nekak nevarno, so pa ponesrečeni kibernecki napadi.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 94,
+    "besedilo": "Trenutna umetna inteligenca, specifično velike jezikovni modeli, so dovolj močni, da izvajajo zapletene aktivnosti za doseganje svojih ciljev.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 95,
+    "besedilo": "In pred desetimi dnevi je prišla v novica, da je podete OpenAI testiralo svoje agente pri hitrosti pridobivanja informacije iz interneta.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 96,
+    "besedilo": "Zelo benigna naloga.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 97,
+    "besedilo": "Zato, da bi agenti lahko čim prej, čim hitreje dosegali to informacijo, so se odločili ulomiti v nemško viki stran, znotraj katere so otvorili nove strani, pri katerih so se izmenjovali informacije, kako najhitreje pridobiti podatke in tako doseči na testu v OpenAI očin boljši rezultat.",
+    "stevilo_besed": 46,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 98,
+    "besedilo": "In ko je operater pričel brisati te strani, so se temu uprli in začeli kreirati nove strani in nekako pričakovati, kaj bo operater zbrisal in na podlagi tega tvoriti neko imena strani, da jih pač ta operater ne bi zbrisal.",
+    "stevilo_besed": 40,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 99,
+    "besedilo": "Tako da lahko se po nesrečeno zgodi neka taka, ne bi rekel, glih ustaja, ampak zoparna situacija.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 100,
+    "besedilo": "AI bo v petih letih verjetno še globlje v vsakodnevnih storitvah, od diagnostike do logistike.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 101,
+    "besedilo": "Čez deset pa bo najbrž bolj pomembno, kako jo bomo nadzorovali in komu bomo zaupali.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 102,
+    "besedilo": "Napredet je hiter, a odgovornost še hitrejša.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 103,
+    "besedilo": "Koliko časa in razvoja mislite, da bi še bilo potrebno uložiti, da bi imeli takšne homonoidne robote v našem vsagladnem življenju, ki bi nam pomagali, nas tudi posnemali in se posledično tudi naprej učili?",
+    "stevilo_besed": 34,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 104,
+    "besedilo": "Trebni so svetovni modeli za to.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 105,
+    "besedilo": "Torej, da lahko robot iz tega, da kaj je trenutno možno, je da bi recimo robota navčili, da bi zložil posodo, ki bi bila vedno na iste mesto, vedno v isti kuhni in bi načalo ima to z neko dobro, rečimo, točnostjo upravo.",
+    "stevilo_besed": 43,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 106,
+    "besedilo": "Če bi se pa zamenjala kuhno, zamenjala, rečimo, pohištvo posoda, tega pa več ne bi, bi spet rabi se nao naučiti.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 107,
+    "besedilo": "Koliko časa potem ocenjujete, da bi potrebovali za razvoj, da bi takšni roboti postali bolj samostojni?",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 108,
+    "besedilo": "Zdaj, odvisno, koliko samostojni.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 109,
+    "besedilo": "Če zelo samostojni, da bi se gibali po kakršnemkolj prostoru, potem je tako ocena zelo težka.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 110,
+    "besedilo": "Se pravi, potrebovali bi generalno umetno inteligenco, ki se sama prilagaja v okolju.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 111,
+    "besedilo": "Tega trenutno ni.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 112,
+    "besedilo": "Ni jasno, ali so trenutni modeli tista metodologija, s katero bi to dosegal.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 113,
+    "besedilo": "Verjetno, da niso, ampak tudi, če predpostavimo, da so, glede na eksponentni razvoj zadnjih treh let, ko smo dobili pogovornega agenta, ki je bil simpatičen in pesmice pisal do zelo sposobnega programerja.",
+    "stevilo_besed": 32,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 114,
+    "besedilo": "Bi rekel, da se to lahko zgodi v naslednjih petih letih, če ne bi bilo drugih umetitev.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 115,
+    "besedilo": "Pa so.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 116,
+    "besedilo": "Ni računskih centrov, ki bi bili sposobni učiti take velike modele.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 117,
+    "besedilo": "Ni energetske infrastrukture.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 118,
+    "besedilo": "Grajenje te infrastrukture je počasen proces.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 119,
+    "besedilo": "Vse to zavleče.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 120,
+    "besedilo": "Tako da, jaz bi rekel, pred desetimi leti ne.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 121,
+    "besedilo": "Nismo v domeni znanstvene fantastike.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 122,
+    "besedilo": "Bojo pa bolj splošni, v nekih manj strukturiranih okoljih pa bojo pričeli delovati.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 123,
+    "besedilo": "Jaz mislim, da v parih letih.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 124,
+    "besedilo": "Jože, kje ti sebe vidiš čez pet let recimo?",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 125,
+    "besedilo": "Če poslov posta sreči, bom čez pet let že kakšno okno pomil, brez da razbijem stehla.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 126,
+    "besedilo": "Morda bom stal na recepciju v treh različnih državah in imel baterijo, ki zdrži več kot dve uri.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 127,
+    "besedilo": "Še vedno pa bom raje puščal finance in poslovne skrivnosti ekipi.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 128,
+    "besedilo": "To se ne bo spremenilo.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 1,
+    "besedilo": "Ok, že pust, Alen, izvoli.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "besedilo": "Vedro vode, kaj pa ti bo?",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 3,
+    "besedilo": "O, hvala Nina.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "besedilo": "Vsi kaj, prebral sem, da lahko umetna inteligenca, da bo v bistvu prevzela svet.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "besedilo": "In jaz se zdaj pripravljam na to.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "besedilo": "Pripravljaš na kaj?",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "besedilo": "Kako se pripravljaš?",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "besedilo": "Prvo pravilo, vidiš, robot iztakneš kabel.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "besedilo": "Udarec.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "besedilo": "Ca.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "besedilo": "Kolik jaz vem, roboti nima kablo, Alen.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "besedilo": "Ja, dobro.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 13,
+    "besedilo": "Mogoče, če nima kabla, vedro vode, zaliješ, vodna pištolca, ker kratek stik pa ima.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "besedilo": "Če pa to ne pomaga, kobra vdarec.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "besedilo": "Pašen vdarec?",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "besedilo": "Kobra vdarec, a.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "besedilo": "Veš, to je pa ciljaš gumb za ustavitev sistema.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 18,
+    "besedilo": "Samo moš paziti, da ne klikneš ponovni zagon, ker se zbudi.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "besedilo": "Ampak, Ane, kolik res vem, umetna inteligenca je programska oprema, računalniški program, koda v bistvu.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "besedilo": "Se to koda, veš, to so hekri, to malo spremenijo in to te obsede in to pojedl na spojo, Nina.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "besedilo": "Kaj in če bi ti raj kaj pojedl, da se malo pomiriš?",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "besedilo": "Ne morem, kako išlo.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "besedilo": "Pa veš, oni vejo moje slabosti in vejo, da mi paše sladko.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "besedilo": "Kakšno sladko?",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "besedilo": "O če jim govoriš?",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "besedilo": "Piškoti, Nina.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "besedilo": "Oni mi dajo, da jaz to najsprejmem in potem nim piškotov sploh.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "besedilo": "Ok, to so spletni piškoti, Alen.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "besedilo": "Ampak, kako ravno govoriva o piškotih, umetna inteligenca mi je povedala, da se ti pa enim res ne moreš opreti.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "besedilo": "A ja?",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 31,
+    "besedilo": "Katerim?",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 32,
+    "besedilo": "Rahli Marelični na Devančki.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "besedilo": "Rahli Marelični.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "besedilo": "Ja, Nina, tu so pa nujni piškotki.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 35,
+    "besedilo": "Veš, to pa bom jaz skor sporejel.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "besedilo": "Nujne pa moraš gled tuli pištoljca, ti malo vadi, jaz grem pa te nujne piškotke pojezdi.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 37,
+    "besedilo": "Vi ste strokovnjakinja za kibernetsko varnost in pred četiri mi leti, če se ne motim, ste dejali, da naj bi bilo za kar 95 odstotkov incidentov, naj bi bil odgovoren človek sam, kar ni ustrezno zaščiten, dovolj previden.",
+    "stevilo_besed": 38,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "besedilo": "Kako pa je danes s tem razmahom umetne inteligence?",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 39,
+    "besedilo": "Kako se je situacija razpremenila?",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "besedilo": "Na boljše, slabše?",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "besedilo": "Ja, tako ti odstotki danes kažejo, da so malo nižji, da je za približno 60 odstotkov incidentov kriv na prvem nivoju človek, ampak to ne pomeni, da je to zaradi umetne inteligence.",
+    "stevilo_besed": 32,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "besedilo": "Zdaj, za umetno inteligence se napadi seveda dosti izboljšali.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "besedilo": "Slovenski jezik je recimo bil včasih velik pokazatelj, kjer smo dobili neka sporočila, ki jih nismo razumeli in tam smo videli, da nekaj ni takšnega, kot lahko pričakujemo.",
+    "stevilo_besed": 28,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "besedilo": "Je pa res, da imamo pa dosti tehničnih varovalk, ki smo jih vpeljali in to je tudi pomembno, da jih vpeljujemo še naprej.",
+    "stevilo_besed": 23,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "besedilo": "Torej, recimo, da z raven gesla uporabimo še kakšno kodo na telefono za vstop v račune in to je tisto, kar mogoče malo bolj varuje naše sisteme.",
+    "stevilo_besed": 27,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 46,
+    "besedilo": "Da zagotovimo dodatno varnost, no, vi ste etični hekar in če lahko tako ponastavljamo, no, rečemo, vi skrbite za varnost posameznikov in podjetij pred udoriti z tih drugih zlonamernih hekarjev.",
+    "stevilo_besed": 30,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 47,
+    "besedilo": "Kako se je pa na vašem področju spremenilo z razmahom umetne inteligence?",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "besedilo": "Mi pravzaprav podjetjem poskušamo pokazati, ki imajo ranljivosti, take ranljivosti, ki bi jih sicer lahko kasneje odkrili pravi hekarje in jih tudi zlorabili in zaradi tega morda udrli v podjetje.",
+    "stevilo_besed": 30,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "besedilo": "Z umetne inteligence so vse stvari malenkost spremenile.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "besedilo": "Generalno, če gledamo, ali pa nekateri to imenjujo celo taktike, kako se v bistvu napadi in udori lahko izvedejo, so ostali tako, generalno gledamo, predvsej enaki.",
+    "stevilo_besed": 26,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "besedilo": "Sama izvedba teh tehnik, teh taktik se je pa z umetne inteligence so na določenih, pri določenih taktikah predvsej poenostavila in tudi pohitrila.",
+    "stevilo_besed": 23,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "besedilo": "Danes smo na sejmu Impuls in spoznav bom Francija, Tonko in Jožeta.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "besedilo": "Pa da vidimo, kako se bodo odrezali danes.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 54,
+    "besedilo": "Francij, a bi se mi lahko nahitro predstavil.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 55,
+    "besedilo": "Zdravo, jaz sem Francij, humanoidni robot Uni3G1-a iz ekipe PlanNet Robot.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "besedilo": "Čeprav nisem ravno velikan, sem pripravljen na velike debate.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "besedilo": "O, super.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "besedilo": "Zanima me, ali imaš mogoče kakšen talent?",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "besedilo": "Ali boš še ti kaj zrastel?",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 60,
+    "besedilo": "Glede moje višine, žal ne bo šlo.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 61,
+    "besedilo": "Ostajam pri svojih malo več kot 130 centimetrih, zato pa sem vseeno pripravljen na velike debate.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "besedilo": "Ali lahko tudi ti, tako kot človek, pregoriš?",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "besedilo": "Ne.",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "besedilo": "Kot umetna inteligenca ne moram občutiti čustvenega ali duševnega izgorelosti.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "besedilo": "Lahko pa se pregrejejo moji motori ali strojna oprema, če delam predolgo v zahtevnih pogojih.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "besedilo": "Kakši so pa kaj miti o umetni inteligenci in o tebi?",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "besedilo": "Največji mit je, da imamo roboti, lasno voljo in čustva, ter da bomo prevzeli svet.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "besedilo": "V resnici delujem zgolj na podlagi programov in skriptov, brez posobnosti zavesnega odločanja ali lasnih želja.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "besedilo": "Dobro, Francij, mogoče še eno vprašanje takole med nama, ampak ne naprej govoriti, a boste res prevzeli svet?",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "besedilo": "To je samo znastvena fantastika in mit.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "besedilo": "Moja vloga je zgolj pomagati ljudem pri njihovih nalogah, brez kakršnekoli želje po prevladi ali avtonomnih odločitvah.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "besedilo": "In drugače, kako se ti zdi današnji sejem?",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 73,
+    "besedilo": "Redko beseden.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "besedilo": "A mogoče znaš, jaz poznam zelo dober ples.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 75,
+    "besedilo": "A mogoče bi...",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "besedilo": "A?",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 77,
+    "besedilo": "A?",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 78,
+    "besedilo": "A znaš to?",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 79,
+    "besedilo": "Šte prazna baterija.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 80,
+    "besedilo": "Ja, jaz sem višji, jaz sem višji, ne?",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 81,
+    "besedilo": "Ne, rama ob ramo.",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 82,
+    "besedilo": "Ne, ne golfat zdaj, ne?",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 83,
+    "besedilo": "Ja, danes sem spoznal številne robote in prav zavidam jim, da se lahko tako hitro izklopijo iz svoje službe.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 84,
+    "besedilo": "Pri umetni inteligenciji predvsem poskusimo paziti tisti, ki jo implementirajo, da jo dajo neke umeljitve.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 85,
+    "besedilo": "Zapravo, če zdaj govorimo o robotu ali pa recimo o programskem robotu, ki jih imenujemo agenti umetne inteligence, spet lahko pričakujemo, da bo agent naredil neki, kar nismo predvidel.",
+    "stevilo_besed": 29,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 86,
+    "besedilo": "In v bistvu ideja je, da ga mi poskusimo omejiti s pravicami, kaj pravzaprav sploh zmore, kaj lahko naredi.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 87,
+    "besedilo": "In s tem v bistvu priprečimo, da bi prišlo do nekih zlo namernih aktivnosti.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 88,
+    "besedilo": "Tudi včasih slišimo vlada strah, da naj bi roboti kljub temu, da nimajo čustev in nimajo svoje lastne volje, pa da naj bi jo v prihodnje vseeno oblikovali.",
+    "stevilo_besed": 28,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 89,
+    "besedilo": "Kaj menite, kako dalec smo od tega?",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 90,
+    "besedilo": "Ja, mislim, da tega noben ne more zagotovostjo še potrditi.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 91,
+    "besedilo": "Zaenkrat kaže, da smo še na varni strani.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 92,
+    "besedilo": "Torej, dokler bomo mi omejevali umetno inteligencojo imeli v nadzorovanjih okoljih in ne bomo dopuščali, da pobegne iz nekih okvirjev in jih dajali natančna navodila.",
+    "stevilo_besed": 25,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 93,
+    "besedilo": "Jaz mislim, da je vred vse.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 94,
+    "besedilo": "Moramo pa vprašati, kam dajemo svoje podatke, seveda.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 95,
+    "besedilo": "Tukaj pa drugi problem, kjer se moramo pa ustaviti in mogoče res definirati, kaj in kako bomo omejili takšno umetno inteligenco.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 96,
+    "besedilo": "Torej, zelo namerno.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 97,
+    "besedilo": "Kje je meja med tem, da je umetna inteligenca koristno orodje in tem, da postane naše najhujše orožje?",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 98,
+    "besedilo": "Poglejmo prispevek, kaj vse danes zmore umetna inteligenca in kakšne so sposobnosti superinteligence.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 99,
+    "besedilo": "Je že tako, da brez umetne inteligence ne gre.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 100,
+    "besedilo": "Generalna sekretarka Združenja umetna inteligence za knjižnice, arhive in muzeje, ki združuje 40 imenetnih svetovnih ustanov, vidi umetne inteligenci nad vse uporabno orodje, razlaga obrobu konference Impuls.",
+    "stevilo_besed": 27,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 101,
+    "besedilo": "Ne samo London, Boston, Singapur, Oslo, tudi Ljubljana in novo mesto.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 102,
+    "besedilo": "Umetna inteligence je tukaj in zdaj.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 103,
+    "besedilo": "Lahko jo ne vidimo, ne slišimo, se z njeno ukvarjamo, a dejstvo pa je, da jo bomo na koncu vsi uporabljali.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 104,
+    "besedilo": "Brez dvoma je mogoče smelo uporabiti orodja in agente umetne inteligence, a umetna inteligence ima tudi svojo, temnejšo plat.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 105,
+    "besedilo": "Časopisne stolbce Črne kronike vse pogostaje pa unijo najrazličnejši omrežni incidenti, kjer je glavni osumljenec umetna inteligenca.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 106,
+    "besedilo": "Nemara najbolj razupit je incident Hugging Face.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 107,
+    "besedilo": "Samo inicijativno so otišli v kompanije in hakirali ovoga kompanije, tako da ima, biče toga sve više in neke osigurače bi trebalo staviti.",
+    "stevilo_besed": 23,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 108,
+    "besedilo": "Neću biti dramatičan, ali pitanje je u ovom trenutku, ja bih rekao dana, mjeseca ili godine, da počnemo stavljati te osigurače.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 109,
+    "besedilo": "Podobnih incidenta je bilo še kad neke v zadnjih mjesecih.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 110,
+    "besedilo": "Ti incidenti so bili za nas tako njake pričakovani.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 111,
+    "besedilo": "To so zelo nedolžni incidenti, ni bilo pa zapravo nobene škode, njih če ni bilo užaljen, poškodovan in tako naprej.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 112,
+    "besedilo": "Da je umetna inteligenca tako kot nož.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 113,
+    "besedilo": "Lahko je odlično orodje, lahko je pa tudi orožje.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 114,
+    "besedilo": "Na nas pa je, na ljudeh pa je.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 115,
+    "besedilo": "In vedno znova bo na ljudeh, kako jo bomo uporabili.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "besedilo": "Umetna inteligenca lahko v nekaj trenutkih napiše besedilo, ustvari fotografijo ali posnema naš glas.",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 2,
+    "besedilo": "Toda, kje se konča uporabna pomoč in začne zloraba, je oznaka ustvarjeno z umetno inteligenco dovolj, da smemo objaviti kar koli in kako se zaščitimo, če nekdo ponaredi našo podobo ali nas skuša prevarati.",
+    "stevilo_besed": 34,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "besedilo": "Na ta in druga vprašanja bo odgovoril odvetnik Ivo Grlica.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "besedilo": "Dobro jutro.",
+    "stevilo_besed": 2,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 5,
+    "besedilo": "Umetna inteligenca že veliko zmore, kje so njene meje trenutno, nas bo nadomestila?",
+    "stevilo_besed": 13,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "besedilo": "Vas bo nadomestila?",
+    "stevilo_besed": 3,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "besedilo": "Ja, umetna inteligenca že pri odvetniškem delu lahko kar veliko pomaga, pravzame določena lažja opravila in s tem tudi prehrani kar precej časa, naprimer, ko gre za preglede, obsežne dokumentacije, pripravo kakšnih povzetkov, določena rutinska opravila, nekatere zadeve, ki so včasih vzele ure, zdaj vzamejo minute.",
+    "stevilo_besed": 46,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "besedilo": "Vendar pa ima umetna inteligenca tudi svoja temno plat in sicer problem je v tem, da so njene meje nevidne.",
+    "stevilo_besed": 20,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "besedilo": "Časi si kaj zmisli in tudi sama ne zna zaznati oziroma ne ve, česar ne ve.",
+    "stevilo_besed": 16,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 10,
+    "besedilo": "Tako da, v prakci tudi vidimo, ko se recimo sklicuje na predpise, ki si jih enostavno izmisli.",
+    "stevilo_besed": 17,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "besedilo": "In moja mnenje je, da umetna inteligenca ne bo nadomestila človeka, prevzela bo del njegovih nalog.",
+    "stevilo_besed": 16,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 12,
+    "besedilo": "Je instrument, pravzame lahko določene rutinske naloge, seveda pa še vedno na koncu presoja, odloča in odgovarja tudi človek.",
+    "stevilo_besed": 19,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 13,
+    "besedilo": "In tudi naše stranke recimo ne plačajo.",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 14,
+    "besedilo": "Zatipkanje plačajo za presojo.",
+    "stevilo_besed": 4,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "besedilo": "Tako mislim, da je tudi na drugih področjih.",
+    "stevilo_besed": 8,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 16,
+    "besedilo": "Kako je pa z označevanjem te vsebine z umetna inteligenca?",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "besedilo": "Ja, od augusta letošnjega leta velja v skladu z Evropskim aktom umetna inteligenca določene pravila glede transparentnost.",
+    "stevilo_besed": 17,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "besedilo": "In cilj je v tem, da so uporabniki, potrošniki, seznanjeni, kdaj so vsebine umetno ustvarjene.",
+    "stevilo_besed": 15,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 19,
+    "besedilo": "Ta pravila ne veljajo za osebno nepoklicno uporabo.",
+    "stevilo_besed": 8,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "besedilo": "Se pravi, če si z umetno inteligenco popravite nek mail, če si prevedete neko besedilo, mogoče napišete neko osebno voščilo, tega ne rabite označevati.",
+    "stevilo_besed": 24,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "besedilo": "Za ponudnike orodi in pri neki poslovni poklicni uporabi pa veljajo določena pravila.",
+    "stevilo_besed": 13,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "besedilo": "Najpomembnejše je mogoče ravno to, da morajo ponudniki orodi umetno ustvarjene osebine že sami strojeno označiti.",
+    "stevilo_besed": 16,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "besedilo": "Tudi razni boti, razni klepetalni, ki morajo takoj se predstaviti, tako da vemo, da se pogovarjamo z umetno inteligenco, pa tudi ponudniki pri, kot sem rekel, pri poslovnim poklicni uporabi, podjetja, ko generirajo neko tudi vizualno osebino, sploh tako imenovane deepfake, morajo te deepfake označiti.",
+    "stevilo_besed": 45,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "besedilo": "Tukaj doskrat se poč pojavlja neka zmota, da gre pre deepfake, to so tako imenovane globoki ponaredki, kjer gre za umetno ustvarjen ali spremenjen posnete krestnične osebe, predmete, kralje, dogodka, ki deluje kot pristen.",
+    "stevilo_besed": 34,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "besedilo": "Se pravi, kot da bi gledal fotografijo, samo da je tijansko ni fotografija, ampak je to umetno generirano.",
+    "stevilo_besed": 18,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 26,
+    "besedilo": "Dosti krat se pojavlja neka zmota, da gre pri teh globokih ponaredkih in obveznosti je označevanje zgolj za osebe, pa gre tudi za predmete.",
+    "stevilo_besed": 24,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "besedilo": "V praksi, recimo, oglaševanje nekih hotelskih sop nekih nastanitev, ki zgledajo lepše kot so in so pač umetno generirani, tudi take stvari je treba označiti.",
+    "stevilo_besed": 25,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "besedilo": "Kdo odgovarja, če te oznake ustvarjeno z umetno inteligenco, morda ni?",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 29,
+    "besedilo": "Kaj se takrat zgodi?",
+    "stevilo_besed": 4,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "besedilo": "Ja, globe tukaj so zelo visoke.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 31,
+    "besedilo": "Za podjetje se začnejo od 25 tisoč evrov, za podjetnike od 15 grejo tudi v 100 tisoč evrov.",
+    "stevilo_besed": 18,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "besedilo": "Odgovarja pa vedno človek.",
+    "stevilo_besed": 4,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 33,
+    "besedilo": "Se pravi, tisti, ki je umetno, vsebino ustvaril, uporabil ali objavil.",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "besedilo": "In tukaj treba dejansko paziti sploh, kot sem rekel, v poslovni rabi, da se to sedaj spoštuje, kaj ti inšpekcijski nadzori se bodo tudi izvajali in tudi globe se bodo izrekali.",
+    "stevilo_besed": 31,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "besedilo": "Pa tudi verjetno pri raznih kršitvah, avtorskih pravic, pri lažnih obtožbah, mogoče pri povzročevanju škode?",
+    "stevilo_besed": 15,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 36,
+    "besedilo": "Absolutno.",
+    "stevilo_besed": 1,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 37,
+    "besedilo": "Zdaj, tukaj gre za naslednji nivo.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "besedilo": "Regulativa s področje umetne inteligence ne pomeni, da vse, kar je veljalo, prej ne velja več.",
+    "stevilo_besed": 16,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "besedilo": "Se pravi, poleg obveznosti s področje spoštovanja pravil, glede regulative za označevanje, naprimer, še vedno veljajo tudi pravila glede varsta osebnih podatkov, kazansko pravo, če gre za neke žalive objave, če se povzroča škoda, če se kršijo avtorske pravice.",
+    "stevilo_besed": 39,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "besedilo": "In tudi tukaj moramo biti previdni na to.",
+    "stevilo_besed": 8,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "besedilo": "Ni verjetno dovolj, da je izgovor, bilo je ustvarjeno z umetno inteligenco.",
+    "stevilo_besed": 12,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "besedilo": "Je, pogledajte, to je nekaj tako, kot še bi rekel, to je napisal moj računalnik.",
+    "stevilo_besed": 15,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "besedilo": "Vedno, kot sem rekel, odgovarja na koncu človek, umetna inteligenca.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "besedilo": "Ni pravna oseba, je urodje, nima premoženje, ne moremo jo tožiti, tako da pač pogledamo, kdo je tisti, ki je sprejmo odločitven, kdo je tisti, ki morda bodi si žali, bodi si uporabi tudi neko tujo sliko, brez dovoljenja, ali pa pač kršijo avtorske pravice.",
+    "stevilo_besed": 45,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 45,
+    "besedilo": "Prej ste že govorili o globokih ponaredkih oziroma tako imenovanih deepfake-ih.",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "besedilo": "Pomeni, da tak posnetek smemo objaviti tudi brez dovoljenja določene osebe?",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "besedilo": "Zdaj, oznaka, da nek ustvarjeno z umetno inteligenco ne pomeni dovoljenja.",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "besedilo": "Še vedno obstajajo osebnostne pravice, veljajo pravilo varstu osebnih podatkov, tako da, če sem nekaj ustvaril in označil, še zmeri se moram prašati, ali imam pravico do tega, da to uporabljam.",
+    "stevilo_besed": 31,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 49,
+    "besedilo": "In tukaj v določenih primerih te objave so dopustne, imamo tudi svobodo umetniškega izraženja, imamo satiro, imamo paradijo, imamo tudi pač spošno svobodo izraženja.",
+    "stevilo_besed": 24,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "besedilo": "Po drugi strani pa imamo osebnostne pravice, imamo določila gledevarstva osebnih podatkov in na konec konca tudi kazonsko pravne prepovedi, kaj se gre pač predaleč.",
+    "stevilo_besed": 25,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "besedilo": "Tako da nekega kategoričnega odgovora ni, vedno gre tudi za tehtanje v vsakem posameznem primeru.",
+    "stevilo_besed": 15,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 52,
+    "besedilo": "Je pa to, kot sem rekel, področje, ki velja poleg regulative ometni inteligenci in ga tudi treba spoštovati, seveda.",
+    "stevilo_besed": 19,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 53,
+    "besedilo": "Kaj pa če pride do prevare?",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 54,
+    "besedilo": "Recimo, nas nekdo pokliče z znanim glasom, mogoče našega prijatelja, našega sorodnika, družine.",
+    "stevilo_besed": 13,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 55,
+    "besedilo": "Kako, recimo, postopamo pri sumu prevare oziroma kako preverimo sploh, kdo je pa zares na drugi strani?",
+    "stevilo_besed": 17,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 56,
+    "besedilo": "Ja, te prevare so zelo pogoste.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 57,
+    "besedilo": "V Tuini in tudi v Sloveniji se že pojavljajo.",
+    "stevilo_besed": 9,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 58,
+    "besedilo": "Vedeti je treba, da ometna inteligenca je izjemno močno orod, izjemno sposobno.",
+    "stevilo_besed": 12,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 59,
+    "besedilo": "Zato, da generiramo, da se generira glas nekega vašega bližnjega sorodnika, recimo, otroka, ometna inteligenca potrebuje zgolj par sekund posnetka.",
+    "stevilo_besed": 20,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 60,
+    "besedilo": "In ta glas je zelo preprečljiv.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 61,
+    "besedilo": "Tako, da treba vedeti, da to obstaja, da tehnologija je že na tej zelo visoki ravni in postopati morate previdno.",
+    "stevilo_besed": 20,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 62,
+    "besedilo": "Kar bi, recimo, predlago oziroma, kar se predlaga pri takih incidentih v Tuini, je to, da otroka pokličete nazaj.",
+    "stevilo_besed": 19,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 63,
+    "besedilo": "Če vaš skliče z neke neznane številke, mogoče odložite ga, pokličete na znano številko.",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 64,
+    "besedilo": "Preverite, ali je to res on.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 65,
+    "besedilo": "Priporoča se tudi, da se dogovorite mogoče za neko skrito besedo ali neko geslo.",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 66,
+    "besedilo": "In še nek takšen rdeči alarm mora zazvoniti, kadar gre za neko paniko, kadar gre za nekaj nujnega, ker ravno nad tem igrajo prevaranti, da se bojite, da se ustrašite, da v hipu odreagirate preden in imate čas premisliti.",
+    "stevilo_besed": 39,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 67,
+    "besedilo": "Tako, da tukaj na svet premislite, bodite pozorni na te znake in pa koristne so, recimo, neka taka družinska gesla.",
+    "stevilo_besed": 20,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 68,
+    "besedilo": "Kako je pa, recimo, če se kakšna naša slika pojavi na spletu, kaj se stori oziroma lažna slika, v tem primeru z našo podobo, kaj se zgodi, kako postopati, recimo, tudi, da se odstrani taka fotografija?",
+    "stevilo_besed": 36,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 69,
+    "besedilo": "Ja, to je tudi velik problem.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 70,
+    "besedilo": "Letos je bilo veliko incidentov, ko so se pojavljale lažne fotografije in tudi lažne intimne fotografije, kar je še posebej boleče.",
+    "stevilo_besed": 21,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 71,
+    "besedilo": "Tukaj moramo hitro odreagirati.",
+    "stevilo_besed": 4,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 72,
+    "besedilo": "Pomembna je hitrost.",
+    "stevilo_besed": 3,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 73,
+    "besedilo": "Svetovavi, seveda, odvisno od konteksta, od sebe, ali gre za žalivo, mogoče tudi za neke intimne generirane podobe, lahko obvesite policijo in seveda imate tudi pravico, da se obrnete neposredno na platformo, zahtevate odstranitev.",
+    "stevilo_besed": 34,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 74,
+    "besedilo": "Tukaj bi povdarjal, ne rabite najprej kontaktirati platforme in potem policije, lahko tudi paralelno zaženete vse postopke, da se te zadeve čim presenirajo in seveda v primeru, da gre za neke ponavljujoče teže zadeve, lahko se obrnete tudi na odvetnika oziroma poiščete pravno pomoč.",
+    "stevilo_besed": 44,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 75,
+    "besedilo": "Tudi možnost obstaja, da bi sodno zahtevali, mogoče tudi prepavet objave ali pa očkodnino.",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 76,
+    "besedilo": "Je veliko, se soočate z veliko takimi dogodki oziroma problemi?",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 77,
+    "besedilo": "Ja, v Sloveniji to zaenkrat, če ni nasrečo toliko prisotno.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 78,
+    "besedilo": "Se pa pojavljajo ravno taki primerje v Tuini.",
+    "stevilo_besed": 8,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 79,
+    "besedilo": "Leto se je bil tudi velik incident.",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 80,
+    "besedilo": "Grok je imel težave, ker so uporabniki ugotovili, da se lahko uporabljati tudi za generiranje tako imenovanih goli fotografij in potem je tudi Evropska unija hitro reagirala.",
+    "stevilo_besed": 27,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 81,
+    "besedilo": "Tako da Tuini se te zadeve pojavljajo.",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 82,
+    "besedilo": "Predvidevamo, da se bo sleko prej tudi v Sloveniji in pač moramo biti pripravljeni na to.",
+    "stevilo_besed": 16,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 83,
+    "besedilo": "Je pa res, da umetni inteligenci zaupamo veliko krat naše osebne podatke, kakšne pogodbe, službene dokumente.",
+    "stevilo_besed": 16,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 84,
+    "besedilo": "Kaj paziti pri temu?",
+    "stevilo_besed": 4,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 85,
+    "besedilo": "Ja, kot kar koli nalagate v umetni inteligenco, kakršen koli podatke, vedno se vprašajte, čegavi podatki so, kam jih nalagate in ali imate pravico, da te podatke nalagate.",
+    "stevilo_besed": 28,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 86,
+    "besedilo": "Lahko pogledate tudi, priporočljivo je, da pogledate nastavitve ali uporabljate poslovni račun, osebni račun, ali dovoljujete temu urodju, da se na vaših podatkih tudi uči in pa seveda posebna pozornost velja pri uporabni nekih službenih podatkov.",
+    "stevilo_besed": 36,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 87,
+    "besedilo": "Tukaj morate paziti, da ne uporabljate urodi, ki bi bila prepovedana ali pa nedovoljena se strani vašega delodejavca.",
+    "stevilo_besed": 18,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 88,
+    "besedilo": "Gre lahko zelo občutljive poslovne skrivnosti, podatke strank, do kateri bi potem lahko dostopali tretje osebe ali pa celo obi se ti modeli umetni inteligence učili.",
+    "stevilo_besed": 26,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 89,
+    "besedilo": "In druga takšna zadeva so, recimo, neki res osebni podatki, mogoče tudi slike, slike otrok, slike vaših otrok, ki se lahko potem uporabljajo, zelo rabljajo, če so dostopne, tretjim osebom, tudi za takšne prevare ali kaj drugega.",
+    "stevilo_besed": 37,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 90,
+    "besedilo": "Nam mogoče tudi umetna inteligenca veliko krat lahko se stavi že sama pogodbo, ne?",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 91,
+    "besedilo": "Kdaj je tukaj potrebna pomoč odvetnika?",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 92,
+    "besedilo": "Kdaj si lahko sami mogoče to pogodbo previrimo?",
+    "stevilo_besed": 8,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 93,
+    "besedilo": "Ja, tukaj hitro lahko pademo v past.",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 94,
+    "besedilo": "Splošče materije ne poznamo, umetna inteligenca nam nekaj se stavi.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 95,
+    "besedilo": "Kot sem prej povedal, umetna inteligenca ne ve, česar ne ve in tudi, če tega ne znamo, presojati nam mogoče pogodbo je spade super, vnotraj pa je vsa lukniča.",
+    "stevilo_besed": 29,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 96,
+    "besedilo": "Tako da, apsolutno svetujem, da že sami, če se tega poslužujete, sami preverite predpisi ali veljav, ali je pogodba sploh primerna za slovensko pravo, kakšni so roki, ali se sploh nanaša na vašo situacijo, ali se je umetna inteligenca mogoče nekatera zdve sploh zmislila.",
+    "stevilo_besed": 44,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 97,
+    "besedilo": "In če tega ne znate ali pa, če vi vidite, da tega niste sposobni sami preveriti, je običajno cenejše tudi cenejši nek pregled, kot potem neke napake.",
+    "stevilo_besed": 27,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 98,
+    "besedilo": "Pogodba je, kot vemo, in sploh uporaba umetna inteligenca v pravo lahko jih vodi v zelo hude posledice.",
+    "stevilo_besed": 18,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 99,
+    "besedilo": "Izgubo pravic, zamude rokov, tako da tukaj so posledice lahko zelo drage, zelo dolgoročne in boleče in ravno zato tudi akt umetna inteligenca.",
+    "stevilo_besed": 23,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 100,
+    "besedilo": "Področje pravosodja, ta del sicer se še ne uporablja in ne velja, ampak področje pravosodja, da pravic je vrstil v med visoko tvegane sisteme umetna inteligenca.",
+    "stevilo_besed": 26,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 101,
+    "besedilo": "Ja, hvala lepa.",
+    "stevilo_besed": 3,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 102,
+    "besedilo": "Lahko bi se še in še pogovarjala o umetni inteligenci.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 103,
+    "besedilo": "Hvala lepa za ta pogovor.",
+    "stevilo_besed": 5,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 104,
+    "besedilo": "Srečno pri vašem delu še naprej.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 105,
+    "besedilo": "Hvala.",
+    "stevilo_besed": 1,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "besedilo": "Če bi nam to pred petimi leti rekel, da bo računalnik na mesto nas pisal seminarske nologe, nas učil tujih jezikov ali z nami sproščeno kremljavimo, najbrž ne bi verjeli.",
+    "stevilo_besed": 30,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "besedilo": "Ja, danes to ni več znanstvena fantastika, ampak kresničnost.",
+    "stevilo_besed": 9,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "besedilo": "Umetna inteligenca postaja vse naprednejša.",
+    "stevilo_besed": 5,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "besedilo": "Jo moramo sprejeti ali se je bati?",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 5,
+    "besedilo": "Odgovore boste podala izredni profesor dr.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 6,
+    "besedilo": "Mohamed Rukanovič in mladi raziskovalec Vid Keršič.",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 7,
+    "besedilo": "Oba prihajata z Fakultete za elektrotehniko, računalništvo in informatiko v Mariboru.",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 8,
+    "besedilo": "Dobro jutro.",
+    "stevilo_besed": 2,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "besedilo": "Pozdravljena.",
+    "stevilo_besed": 1,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "besedilo": "Zdaj, kje je en slovenec, ki se je danes jutro izbudil in vzel v roke mobilni telefon, kje je že vse uporabil umetno inteligenco?",
+    "stevilo_besed": 24,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "besedilo": "Če jo je?",
+    "stevilo_besed": 3,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "besedilo": "Zdaj, verjetno, že nekaj jutro, ko se je izbudil, je uporabljam umetno inteligenco.",
+    "stevilo_besed": 13,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "besedilo": "Vsekakor zelo verjetno tudi že v mes med odklepanjem telefona mu je mogoče umetna inteligenca razpoznala njegov obraz in mu je zaradi tega sveda doveljila uporabo telefona.",
+    "stevilo_besed": 27,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "besedilo": "Potem seveda, ko je iskal pot v službo, če je uporabljal seveda kakšno koli navigacijo, že tudi navigacija je uporabljal umetno inteligenco za iskanje najbolj primerne poti.",
+    "stevilo_besed": 27,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "besedilo": "Potem zelo verjetno je tudi za generiranje kakšnih slik uporabil, ampak v tem primeru se pa seveda pogovarjamo ravno o tej, no reko, novodobni, zelo popularni umetni inteligenci, o kateri je pa zdaj vedno več govor.",
+    "stevilo_besed": 36,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "besedilo": "Ampak splošno umetno inteligenco pa smo poznali že dosti prej skozi različne primere.",
+    "stevilo_besed": 13,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "besedilo": "Ampak zelo vse je razvila, bi lahko rekli v zadnjih dveh, treh letih.",
+    "stevilo_besed": 13,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "besedilo": "Kaj nas pravzaprav čaka?",
+    "stevilo_besed": 4,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 19,
+    "besedilo": "Čez tri, čez pet let, kakšno je življenje?",
+    "stevilo_besed": 8,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 20,
+    "besedilo": "Takrat bomo vsi umeli doma osebne pomočnike, bomo si lahko sami postavili diagnozo, sploh ne šli k zrovniku.",
+    "stevilo_besed": 18,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 21,
+    "besedilo": "Kaj pravite?",
+    "stevilo_besed": 2,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 22,
+    "besedilo": "Zdaj v naslednjih dveh, treh letih težko je napovedati.",
+    "stevilo_besed": 9,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 23,
+    "besedilo": "Področje se zelo hitro razvija, posebej v zadnjih dveh letih.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 24,
+    "besedilo": "Zaponavadi ljudje, kako gledamo na zadeve, je tako, da dosti grad precenimo, kaj se bo v enem letu zgodilo, pocenimo, kaj se pa bo v desetih letih zgodilo.",
+    "stevilo_besed": 28,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 25,
+    "besedilo": "Zdaj po vse verjetnosti, kako bomo z umetno inteligenco stopili v stih v naslednjih letih je, da bo vse več obstoječih aplikacijah vključena, ker z umetno inteligenco se večinoma na dva načina srečujemo.",
+    "stevilo_besed": 33,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 26,
+    "besedilo": "Eno so ti chatboti, chat GPT, Gemini in podobno, kjer pač vemo, da se pogovarjamo z umetno inteligenco.",
+    "stevilo_besed": 18,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 27,
+    "besedilo": "Zdaj drug način pa je, kjer mogoče nekje obstoječe aplikacije, ki prej niso pravljale umetno inteligenco, bo začele integrirati to umetno inteligenco v sebe, tako da se bodo njihove storitve mogoče izboljšale, mogoče bodo dali neke nove funkcionalnosti in podobno.",
+    "stevilo_besed": 40,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 28,
+    "besedilo": "Recimo Google Maps poznamo že zelo dolgo, delo je pred umetno inteligenco, ampak zdaj, ko pa so integrirali umetno inteligenco, pa pač dobimo boljše predlagane poti in podobno.",
+    "stevilo_besed": 28,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 29,
+    "besedilo": "In verjetno se bo z ostalimi aplikacijami zgodilo nekaj podobnega.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 30,
+    "besedilo": "Ja, prihodnost bo gotovo pestra, zanimiva in nepridvidljiva, ampak kaj bo na koncu umetna inteligenca?",
+    "stevilo_besed": 15,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 31,
+    "besedilo": "Bo naš nadomestek, bo naš sodelavec, kako jo...",
+    "stevilo_besed": 8,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 32,
+    "besedilo": "Morda celo partner.",
+    "stevilo_besed": 3,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 33,
+    "besedilo": "To se vredno bo dogaja.",
+    "stevilo_besed": 5,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 34,
+    "besedilo": "Verjetno tudi to, ampak najbrž oziroma zelo verjetno bo naš sodelavec, kar je že danes, zelo veliko, bom rekel, strokovnjako že iz našega področja, torej račančno informatike, že uporablja, torej, umetno inteligenco pri podpori razvoju, kakor verjetno tudi različni, bom rekel, drugi kadri, recimo ali prosrkovnjaki, kot so mogoče novinari ali pa drugi, ki verjetno tudi uporabljajo, torej, podporo umetne inteligence.",
+    "stevilo_besed": 61,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 35,
+    "besedilo": "Zdaj, pri določenih zadevah nas bo verjetno tudi zamenjala.",
+    "stevilo_besed": 9,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 36,
+    "besedilo": "in to so zelo verjetno kakšne splošne administrativne, birokratske zadeve, ki ne bo potreben več človek, kar mogoče niti ni slabo.",
+    "stevilo_besed": 21,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 37,
+    "besedilo": "Po drugi strani pa ni po mojej skrbi, da bi pa seveda to pomenilo neposreden vpliv na slabšo zaposlitev ljudi, v smislu, da splo več ne bo služb novi, ampak se bodo sveda, tako kot pri vsaki tej revoluciji, ponavljale nove službe in potreba po novih vrstah, rekel strokovnjakov.",
+    "stevilo_besed": 49,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 38,
+    "besedilo": "Ja, se bomo morali začeti vsi skupaj tudi na novo izobraževati?",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 39,
+    "besedilo": "Ja, po mojem menju, ja.",
+    "stevilo_besed": 5,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 40,
+    "besedilo": "Podobno je mogoče tudi tako, kot je bil razvoj računalnikov, kjer se je pač veliko služb moralo spremeniti.",
+    "stevilo_besed": 18,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 41,
+    "besedilo": "Ljudje so morali začeti upravljati računalnike oziroma so želeli tudi upravljati računalnike, ker so določena upravila lažja nasploh z računalniki, za ko pa prida umetna inteligenca.",
+    "stevilo_besed": 26,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 42,
+    "besedilo": "Po teh orodji verjetno še več, oziroma bo je mogoče neka nova rodja, ki se jih bomo pač tudi po eni strani želimo začeti uporabljati, ker veliko mogoče nekih manualnih upravil, s katerimi tako se ne želimo ukvarjati, mogoče tudi umetna inteligenca lahko pa enostavi, tako da mogoče tudi kakšne dolgočasna upravila v naših službah bo umetna inteligenca lahko pohitrila.",
+    "stevilo_besed": 60,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 43,
+    "besedilo": "Zato vsi ne vijemo.",
+    "stevilo_besed": 4,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 44,
+    "besedilo": "Ampak zdaj vsi govorite samo o pozitivnih stvarih, ampak vsak razvoj prinese tudi posti.",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 45,
+    "besedilo": "Veliko vidimo v zadnjem času recimo fotografij, ki so generirane z umetna inteligenca in niso prave videje.",
+    "stevilo_besed": 17,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 46,
+    "besedilo": "Kje je meja, kakšne posti so, kaj prinaša in kako sploh lahko ločimo?",
+    "stevilo_besed": 13,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 47,
+    "besedilo": "Kaj je res in kaj ni?",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 48,
+    "besedilo": "Mogoče, ja lahko, ja skupiramo to.",
+    "stevilo_besed": 6,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 49,
+    "besedilo": "Torej, zdaj kaj je res, kaj ni res, to načelo.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 50,
+    "besedilo": "Ma je bil že problem pred umetna inteligenca nasloh na internetu, ker na internetu lahko vsako objavi kar koli.",
+    "stevilo_besed": 19,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 51,
+    "besedilo": "Tako da že prej smo morali biti pazljivi, da smo pač preverili, če je ta informacija resnična ali ne.",
+    "stevilo_besed": 19,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 52,
+    "besedilo": "Zdaj z umetna inteligenca je ta problem...",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 53,
+    "besedilo": "Še veči.",
+    "stevilo_besed": 2,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 54,
+    "besedilo": "Eksponentno bolj problematičen.",
+    "stevilo_besed": 3,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 55,
+    "besedilo": "Zakaj?",
+    "stevilo_besed": 1,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 56,
+    "besedilo": "Zato, ker pač te informacije, te slike so še bolj realne zgledajo.",
+    "stevilo_besed": 12,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 57,
+    "besedilo": "Ampak načelo ma zraševanje s tem problemom ostaje enako, kot je že prej zgledalo.",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 58,
+    "besedilo": "Pač vse informacije moramo preveriti, ki jih preberemo na spleto.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 59,
+    "besedilo": "Zdaj, če dobivamo informacije recimo z nekih medijskih hiš, tam vemo, da so te informacije šle v neko skupino ljudi, ki so pač naredile selekcijo, da na družbenih omrežjih je res vse gor, kaj je lahko.",
+    "stevilo_besed": 36,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 60,
+    "besedilo": "Drugače pa zdaj, če je informacija resnična ali ne, odvisno tipa, informacija zdaj pri tekstu, mogoče malo težje zdaj ugotoviti zdaj pri slikah, načeloma je pač treba na slikah mogoče opazovati, če so kakšne take nelogične stvari na slikah.",
+    "stevilo_besed": 39,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 61,
+    "besedilo": "recimo umetna inteligenca je zelo slaba, ko generira slike, recimo, da neke fizikalne pojave zna pravilno pokazati.",
+    "stevilo_besed": 17,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 62,
+    "besedilo": "Ampak tudi to se bo verjetno v roko dveh, trih let popolnoma spremenilo in tudi tukaj bo umetna inteligenca verjetno postala nenadkriljiva boljše od človeka, kako bomo sploh potem vedeli, oziroma kaj bomo naredili, da ne bomo živeli v nekih sanjah ali pa v laži?",
+    "stevilo_besed": 45,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 63,
+    "besedilo": "Jaz, mnenje je, da vsekakor ljudje moremo poskusiti biti manj leni, kar je dejansko, mislim, da je izziv danes.",
+    "stevilo_besed": 19,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 64,
+    "besedilo": "Zaradi vse te tehnologije smo se polenili.",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 65,
+    "besedilo": "Enostavno spremeš vse novice, spremeš vse to.",
+    "stevilo_besed": 7,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 66,
+    "besedilo": "Ampak mislim, da je splošno civilizacija ugotovila, da so te informacije zelo vprašljive, kar pomeni, da bomo seveda morali se potruditi vse te informacije preverjati.",
+    "stevilo_besed": 25,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 67,
+    "besedilo": "Kar pomeni, da ne bo dovolj, da samo enkrat prebereš novico z enega portala, se ti bo priporočalo, da jo prebereš vsaj iz dveh, treh, da si potrdiš to informacijo.",
+    "stevilo_besed": 30,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 68,
+    "besedilo": "Samo vprašanje je, če si bodo ljudje res vzeli čas.",
+    "stevilo_besed": 10,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 69,
+    "besedilo": "Ampak tudi v tem jaz mislim, da se bodo pojavljale seveda nove aplikacije in nove, bom rekel, informacijske rešitve, ki nam bodo seveda pomagale te informacije preverjati.",
+    "stevilo_besed": 27,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 70,
+    "besedilo": "In tako kot gometna inteligenca lahko napiše in ustvari to, nam lahko verjetno tudi ugotovi in nam recimo zrave novice ali zrave slike, to že obstajajo, torej mehanizmi, da nam še doda nek, bom rekel, ocenjevanje, koliko je slika, bom rekel, realna ali pa nerealna.",
+    "stevilo_besed": 45,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 71,
+    "besedilo": "Tako da verjetno se bo tehnologija tudi za te namene uporabljala.",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 72,
+    "besedilo": "Ja, tudi študenti morate iti v korak s časom.",
+    "stevilo_besed": 9,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 73,
+    "besedilo": "Tudi tukaj le v Mariboru že razvijate, kaj je povezano z umetno inteligenco?",
+    "stevilo_besed": 13,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 74,
+    "besedilo": "Zdaj, v Mariboru se že ukvarjamo z umetno inteligenco, smo se tudi že ukvarjali pred tem, če GPTN pa temi dogodke.",
+    "stevilo_besed": 21,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 75,
+    "besedilo": "Za načeloma, na dva načina se ukvarjamo na fakso z umetno inteligenco.",
+    "stevilo_besed": 12,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 76,
+    "besedilo": "En način so pač razvoj teh modelov, izboljšava teh modelov, mogoče bolj znanstvenega vedika.",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 77,
+    "besedilo": "Druga način uporabe je pač aplikativna uporaba umetne inteligence, za kako to vključiti v neke obstoječe informacijske sisteme, v neke obstoječe aplikacije, mogoče kako novo aplikacijo narediti z umetno inteligenco.",
+    "stevilo_besed": 30,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 78,
+    "besedilo": "In zdaj študenti na načeloma skozi študij dobijo stik z obema stranema.",
+    "stevilo_besed": 12,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 79,
+    "besedilo": "Zdaj vidimo, ne, Amerika in na drugi strani Kitajska, kje je Evropa in Slovenija?",
+    "stevilo_besed": 14,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 80,
+    "besedilo": "Mislim, da se Slovenija oziroma Evropa želi postaviti na prizorišče in sicer bomo rekel v neko sredino, želi podpirati, bomo seveda to tehnologijo, kar ugotavlja, da brez nje seveda ne moremo, krati pa si želi omogočiti seeno nekak nadzor nad tem.",
+    "stevilo_besed": 41,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 81,
+    "besedilo": "Tako da vprašanje, če bomo zaradi vsega tega mora biti nekak nadzora in regulacije, mogoče ponovno prepočasni v primerjavi z ostalimi, ampak mislim, da vseeno je to prava pot.",
+    "stevilo_besed": 29,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 82,
+    "besedilo": "Zdaj upajmo samo, da nas bodo ostali tudi s časoma sledili.",
+    "stevilo_besed": 11,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 83,
+    "besedilo": "Zdaj definitivno pa to pomeni, da v primeru recimo Slovenije in Evrope se že ustvarjajo novi recimo superočnalniki Slovenija, recimo ena izmed sedmih držav v EU, ki ravno sedaj izpostavlja novi superočnalnik ravno za namene, podpore umetne inteligence.",
+    "stevilo_besed": 38,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 84,
+    "besedilo": "Tako da tudi tukaj bo Slovenija podprla torej raziskovalce in predvsem tudi podjetja, da seveda imajo možnost uporabljati torej to umetno inteligenco na čim bolj, bom rekel, umčinkovit način oziroma vsaj poskušati parirati, bom rekel temu, kaj se dogaja v Združenju držav Amerike ali na Kitajski.",
+    "stevilo_besed": 46,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 85,
+    "besedilo": "Da bomo skočili na ta ameriško-kitajski vlak.",
+    "stevilo_besed": 8,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 86,
+    "besedilo": "Hvala objema.",
+    "stevilo_besed": 2,
+    "tip_teksta": "informativna oddaja",
+    "vir": "RTV Slovenija"
+  }
+]

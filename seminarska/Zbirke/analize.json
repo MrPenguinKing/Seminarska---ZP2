@@ -1,0 +1,493 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1e5bc1484cf0febda8a08a"
+    },
+    "video_id": "v01",
+    "metoda": "TF-IDF",
+    "kljucne_besede": [
+      {
+        "beseda": "jože",
+        "ocena": 0.01402,
+        "stevilo": 11,
+        "DF": 2
+      },
+      {
+        "beseda": "naučiti",
+        "ocena": 0.01274,
+        "stevilo": 5,
+        "DF": 1
+      },
+      {
+        "beseda": "prostor",
+        "ocena": 0.01274,
+        "stevilo": 5,
+        "DF": 1
+      },
+      {
+        "beseda": "kamera",
+        "ocena": 0.01019,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "miza",
+        "ocena": 0.01019,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "zaznavati",
+        "ocena": 0.01019,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "gibati",
+        "ocena": 0.00765,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "luka",
+        "ocena": 0.00765,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "operater",
+        "ocena": 0.00765,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "prepoznati",
+        "ocena": 0.00765,
+        "stevilo": 3,
+        "DF": 1
+      }
+    ],
+    "teme": [
+      "robotika",
+      "računalniški vid in zaznavanje okolja",
+      "strojno učenje"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1e5bc1484cf0febda8a08b"
+    },
+    "video_id": "v02",
+    "metoda": "TF-IDF",
+    "kljucne_besede": [
+      {
+        "beseda": "bistvo",
+        "ocena": 0.01233,
+        "stevilo": 5,
+        "DF": 1
+      },
+      {
+        "beseda": "robot",
+        "ocena": 0.0111,
+        "stevilo": 9,
+        "DF": 2
+      },
+      {
+        "beseda": "nina",
+        "ocena": 0.00987,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "piškot",
+        "ocena": 0.00987,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "incident",
+        "ocena": 0.00863,
+        "stevilo": 7,
+        "DF": 2
+      },
+      {
+        "beseda": "francij",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "hekar",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "kabel",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "koda",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "mit",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      }
+    ],
+    "teme": [
+      "kibernetska varnost",
+      "zlorabe in incidenti z umetno inteligenco"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1e5bc1484cf0febda8a08c"
+    },
+    "video_id": "v03",
+    "metoda": "TF-IDF",
+    "kljucne_besede": [
+      {
+        "beseda": "veljati",
+        "ocena": 0.01933,
+        "stevilo": 11,
+        "DF": 1
+      },
+      {
+        "beseda": "ustvarjen",
+        "ocena": 0.0123,
+        "stevilo": 7,
+        "DF": 1
+      },
+      {
+        "beseda": "pogodba",
+        "ocena": 0.01054,
+        "stevilo": 6,
+        "DF": 1
+      },
+      {
+        "beseda": "oseba",
+        "ocena": 0.00879,
+        "stevilo": 5,
+        "DF": 1
+      },
+      {
+        "beseda": "pravica",
+        "ocena": 0.00879,
+        "stevilo": 10,
+        "DF": 2
+      },
+      {
+        "beseda": "imenovan",
+        "ocena": 0.00703,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "lažen",
+        "ocena": 0.00703,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "oseben",
+        "ocena": 0.00703,
+        "stevilo": 8,
+        "DF": 2
+      },
+      {
+        "beseda": "otrok",
+        "ocena": 0.00703,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "označiti",
+        "ocena": 0.00703,
+        "stevilo": 4,
+        "DF": 1
+      }
+    ],
+    "teme": [
+      "pravo in zakonodaja",
+      "ponarejene vsebine (deepfake)",
+      "varstvo osebnih podatkov"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1e5bc1484cf0febda8a08d"
+    },
+    "video_id": "v04",
+    "metoda": "TF-IDF",
+    "kljucne_besede": [
+      {
+        "beseda": "način",
+        "ocena": 0.01342,
+        "stevilo": 6,
+        "DF": 1
+      },
+      {
+        "beseda": "informacija",
+        "ocena": 0.0123,
+        "stevilo": 11,
+        "DF": 2
+      },
+      {
+        "beseda": "obstoječ",
+        "ocena": 0.00894,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "pot",
+        "ocena": 0.00894,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "slika",
+        "ocena": 0.00894,
+        "stevilo": 8,
+        "DF": 2
+      },
+      {
+        "beseda": "mogoč",
+        "ocena": 0.00696,
+        "stevilo": 15,
+        "DF": 3
+      },
+      {
+        "beseda": "aplikacija",
+        "ocena": 0.00671,
+        "stevilo": 6,
+        "DF": 2
+      },
+      {
+        "beseda": "evropa",
+        "ocena": 0.00671,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "maribor",
+        "ocena": 0.00671,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "podpora",
+        "ocena": 0.00671,
+        "stevilo": 3,
+        "DF": 1
+      }
+    ],
+    "teme": [
+      "resničnost informacij in slik",
+      "vsakdanja raba umetne inteligence",
+      "razvoj umetne inteligence v Evropi"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1e5bc1484cf0febda8a08e"
+    },
+    "video_id": "v01",
+    "metoda": "pogostost",
+    "kljucne_besede": [
+      {
+        "beseda": "reči",
+        "ocena": 17
+      },
+      {
+        "beseda": "jože",
+        "ocena": 11
+      },
+      {
+        "beseda": "imeti",
+        "ocena": 9
+      },
+      {
+        "beseda": "leto",
+        "ocena": 7
+      },
+      {
+        "beseda": "model",
+        "ocena": 7
+      },
+      {
+        "beseda": "robot",
+        "ocena": 6
+      },
+      {
+        "beseda": "čakati",
+        "ocena": 6
+      },
+      {
+        "beseda": "misliti",
+        "ocena": 5
+      },
+      {
+        "beseda": "naučiti",
+        "ocena": 5
+      },
+      {
+        "beseda": "okolje",
+        "ocena": 5
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1e5bc1484cf0febda8a08f"
+    },
+    "video_id": "v02",
+    "metoda": "pogostost",
+    "kljucne_besede": [
+      {
+        "beseda": "umeten",
+        "ocena": 25
+      },
+      {
+        "beseda": "inteligenca",
+        "ocena": 23
+      },
+      {
+        "beseda": "imeti",
+        "ocena": 10
+      },
+      {
+        "beseda": "robot",
+        "ocena": 9
+      },
+      {
+        "beseda": "mogoč",
+        "ocena": 8
+      },
+      {
+        "beseda": "incident",
+        "ocena": 7
+      },
+      {
+        "beseda": "vedeti",
+        "ocena": 6
+      },
+      {
+        "beseda": "človek",
+        "ocena": 6
+      },
+      {
+        "beseda": "bistvo",
+        "ocena": 5
+      },
+      {
+        "beseda": "videti",
+        "ocena": 5
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1e5bc1484cf0febda8a090"
+    },
+    "video_id": "v03",
+    "metoda": "pogostost",
+    "kljucne_besede": [
+      {
+        "beseda": "inteligenca",
+        "ocena": 29
+      },
+      {
+        "beseda": "umeten",
+        "ocena": 26
+      },
+      {
+        "beseda": "reči",
+        "ocena": 16
+      },
+      {
+        "beseda": "iti",
+        "ocena": 15
+      },
+      {
+        "beseda": "imeti",
+        "ocena": 12
+      },
+      {
+        "beseda": "mogoč",
+        "ocena": 12
+      },
+      {
+        "beseda": "podatek",
+        "ocena": 11
+      },
+      {
+        "beseda": "veljati",
+        "ocena": 11
+      },
+      {
+        "beseda": "morati",
+        "ocena": 10
+      },
+      {
+        "beseda": "pravica",
+        "ocena": 10
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1e5bc1484cf0febda8a091"
+    },
+    "video_id": "v04",
+    "metoda": "pogostost",
+    "kljucne_besede": [
+      {
+        "beseda": "inteligenca",
+        "ocena": 33
+      },
+      {
+        "beseda": "umeten",
+        "ocena": 32
+      },
+      {
+        "beseda": "reči",
+        "ocena": 21
+      },
+      {
+        "beseda": "mogoč",
+        "ocena": 15
+      },
+      {
+        "beseda": "informacija",
+        "ocena": 11
+      },
+      {
+        "beseda": "nov",
+        "ocena": 11
+      },
+      {
+        "beseda": "leto",
+        "ocena": 9
+      },
+      {
+        "beseda": "morati",
+        "ocena": 9
+      },
+      {
+        "beseda": "slika",
+        "ocena": 8
+      },
+      {
+        "beseda": "uporabljati",
+        "ocena": 8
+      }
+    ]
+  }
+]

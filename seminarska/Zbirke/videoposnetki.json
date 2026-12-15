@@ -1,0 +1,329 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1c3b87f4812d6407820ad8"
+    },
+    "video_id": "v01",
+    "naslov": "Krasni novi um: Kako inteligentna je umetna inteligenca?",
+    "datum": {
+      "$date": "2026-09-29T00:00:00Z"
+    },
+    "vrsta": "dokumentarna oddaja",
+    "oddaja": "Krasni novi um",
+    "vir": "RTV Slovenija",
+    "povezava": "https://www.youtube.com/watch?v=wyhaZtts8Fs",
+    "opis": "Kaj je pri umetni inteligenci zares inteligentnega? Zakaj klepetalni roboti halucinirajo, zakaj nam tako radi ugajajo in zakaj jim ljudje včasih zaupamo celo bolj kot ljudem? V oddaji Krasni novi um raziskujemo, kako delujejo veliki jezikovni modeli, v čem se razlikujejo od spletnih iskalnikov in zakaj je umetna inteligenca v zadnjih letih doživela tako velik razmah. Z gosti se pogovarjamo tudi o tem, zakaj klepetalne robote hitro začnemo dojemati kot sogovornike, koliko nalog in razmišljanja smo pripravljeni prepustiti tehnologiji ter kje je meja med posnemanjem človeške inteligence in dejanskim razumevanjem.",
+    "kljucne_besede": [
+      {
+        "beseda": "jože",
+        "ocena": 0.01402,
+        "stevilo": 11,
+        "DF": 2
+      },
+      {
+        "beseda": "naučiti",
+        "ocena": 0.01274,
+        "stevilo": 5,
+        "DF": 1
+      },
+      {
+        "beseda": "prostor",
+        "ocena": 0.01274,
+        "stevilo": 5,
+        "DF": 1
+      },
+      {
+        "beseda": "kamera",
+        "ocena": 0.01019,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "miza",
+        "ocena": 0.01019,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "zaznavati",
+        "ocena": 0.01019,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "gibati",
+        "ocena": 0.00765,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "luka",
+        "ocena": 0.00765,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "operater",
+        "ocena": 0.00765,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "prepoznati",
+        "ocena": 0.00765,
+        "stevilo": 3,
+        "DF": 1
+      }
+    ],
+    "teme": [
+      "robotika",
+      "računalniški vid in zaznavanje okolja",
+      "strojno učenje"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b87f4812d6407820ad9"
+    },
+    "video_id": "v02",
+    "naslov": "Kako umetna inteligenca spreminja kibernetske napade? | Krasni novi um",
+    "datum": {
+      "$date": "2026-11-24T00:00:00Z"
+    },
+    "vrsta": "dokumentarna oddaja",
+    "oddaja": "Krasni novi um",
+    "vir": "RTV Slovenija",
+    "povezava": "https://www.youtube.com/watch?v=9EVNAmVMtkQ",
+    "opis": "Umetna inteligenca nam lahko pomaga pri delu, učenju in vsakdanjih opravilih, iste zmogljivosti pa je mogoče uporabiti tudi za napade, prevare in iskanje varnostnih ranljivosti. V oddaji Krasni novi um se podajamo na temno stran umetne inteligence. Z dr. Lili Nemec Zlatolas s Fakultete za elektrotehniko, računalništvo in informatiko Univerze v Mariboru ter etičnim hekerjem Grego Prešernom iz podjetja Carbonsec govorimo o tem, kako umetna inteligenca spreminja področje kibernetske varnosti. Kako lahko napadalcem olajša iskanje naših šibkih točk? Katere nevarnosti prinašajo vse zmogljivejša orodja in kako prepoznati poskuse zlorab? Hkrati pa: ali lahko prav umetno inteligenco uporabimo tudi za učinkovitejšo obrambo pred kibernetskimi napadi?",
+    "kljucne_besede": [
+      {
+        "beseda": "bistvo",
+        "ocena": 0.01233,
+        "stevilo": 5,
+        "DF": 1
+      },
+      {
+        "beseda": "robot",
+        "ocena": 0.0111,
+        "stevilo": 9,
+        "DF": 2
+      },
+      {
+        "beseda": "nina",
+        "ocena": 0.00987,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "piškot",
+        "ocena": 0.00987,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "incident",
+        "ocena": 0.00863,
+        "stevilo": 7,
+        "DF": 2
+      },
+      {
+        "beseda": "francij",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "hekar",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "kabel",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "koda",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "mit",
+        "ocena": 0.0074,
+        "stevilo": 3,
+        "DF": 1
+      }
+    ],
+    "teme": [
+      "kibernetska varnost",
+      "zlorabe in incidenti z umetno inteligenco"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b87f4812d6407820ada"
+    },
+    "video_id": "v03",
+    "naslov": "Prednosti in pasti umetne inteligence",
+    "datum": {
+      "$date": "2026-10-27T00:00:00Z"
+    },
+    "vrsta": "informativna oddaja",
+    "oddaja": "Dobro jutro",
+    "vir": "RTV Slovenija",
+    "povezava": "https://365.rtvslo.si/arhiv/dobro-jutro/175260203",
+    "opis": "Umetna inteligenca lahko v nekaj trenutkih napiše besedilo, ustvari fotografijo ali posnema naš glas. Kje se konča uporabna pomoč in začne zloraba? V jutranjem pogovoru odvetnik Ivo Grlica pojasnjuje, kaj prinaša evropski akt o umetni inteligenci: obveznost označevanja umetno ustvarjenih vsebin (tudi tako imenovanih globokih ponaredkov), visoke globe za kršitelje in odgovornost, ki jo vedno nosi človek. Govori tudi o prevarah s ponarejenim glasom bližnjih, o tem, kaj storiti, če se na spletu pojavi lažna fotografija z našo podobo, ter o previdnosti pri nalaganju osebnih in službenih podatkov ali pogodb v orodja umetne inteligence.",
+    "kljucne_besede": [
+      {
+        "beseda": "veljati",
+        "ocena": 0.01933,
+        "stevilo": 11,
+        "DF": 1
+      },
+      {
+        "beseda": "ustvarjen",
+        "ocena": 0.0123,
+        "stevilo": 7,
+        "DF": 1
+      },
+      {
+        "beseda": "pogodba",
+        "ocena": 0.01054,
+        "stevilo": 6,
+        "DF": 1
+      },
+      {
+        "beseda": "oseba",
+        "ocena": 0.00879,
+        "stevilo": 5,
+        "DF": 1
+      },
+      {
+        "beseda": "pravica",
+        "ocena": 0.00879,
+        "stevilo": 10,
+        "DF": 2
+      },
+      {
+        "beseda": "imenovan",
+        "ocena": 0.00703,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "lažen",
+        "ocena": 0.00703,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "oseben",
+        "ocena": 0.00703,
+        "stevilo": 8,
+        "DF": 2
+      },
+      {
+        "beseda": "otrok",
+        "ocena": 0.00703,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "označiti",
+        "ocena": 0.00703,
+        "stevilo": 4,
+        "DF": 1
+      }
+    ],
+    "teme": [
+      "pravo in zakonodaja",
+      "ponarejene vsebine (deepfake)",
+      "varstvo osebnih podatkov"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b87f4812d6407820adb"
+    },
+    "video_id": "v04",
+    "naslov": "Umetna inteligenca v 2026",
+    "datum": {
+      "$date": "2026-01-27T00:00:00Z"
+    },
+    "vrsta": "informativna oddaja",
+    "oddaja": "Dobro jutro",
+    "vir": "RTV Slovenija",
+    "povezava": "https://365.rtvslo.si/arhiv/dobro-jutro/175193565",
+    "opis": "Umetna inteligenca postaja vse naprednejša: jo moramo sprejeti ali se je bati? V jutranjem pogovoru o tem odgovarjata izredni profesor in mladi raziskovalec s Fakultete za elektrotehniko, računalništvo in informatiko Univerze v Mariboru. Govorijo o vsakdanji rabi umetne inteligence (od odklepanja telefona do navigacije), o tem, kaj lahko pričakujemo v prihodnjih letih, o vplivu na delovna mesta in potrebi po novem izobraževanju, o težavah pri ločevanju resničnih informacij in slik od ustvarjenih ter o položaju Evrope in Slovenije v tekmi z ZDA in Kitajsko, vključno z novim slovenskim superračunalnikom.",
+    "kljucne_besede": [
+      {
+        "beseda": "način",
+        "ocena": 0.01342,
+        "stevilo": 6,
+        "DF": 1
+      },
+      {
+        "beseda": "informacija",
+        "ocena": 0.0123,
+        "stevilo": 11,
+        "DF": 2
+      },
+      {
+        "beseda": "obstoječ",
+        "ocena": 0.00894,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "pot",
+        "ocena": 0.00894,
+        "stevilo": 4,
+        "DF": 1
+      },
+      {
+        "beseda": "slika",
+        "ocena": 0.00894,
+        "stevilo": 8,
+        "DF": 2
+      },
+      {
+        "beseda": "mogoč",
+        "ocena": 0.00696,
+        "stevilo": 15,
+        "DF": 3
+      },
+      {
+        "beseda": "aplikacija",
+        "ocena": 0.00671,
+        "stevilo": 6,
+        "DF": 2
+      },
+      {
+        "beseda": "evropa",
+        "ocena": 0.00671,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "maribor",
+        "ocena": 0.00671,
+        "stevilo": 3,
+        "DF": 1
+      },
+      {
+        "beseda": "podpora",
+        "ocena": 0.00671,
+        "stevilo": 3,
+        "DF": 1
+      }
+    ],
+    "teme": [
+      "resničnost informacij in slik",
+      "vsakdanja raba umetne inteligence",
+      "razvoj umetne inteligence v Evropi"
+    ]
+  }
+]
